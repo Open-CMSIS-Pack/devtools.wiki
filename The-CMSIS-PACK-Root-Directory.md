@@ -26,9 +26,9 @@ As an alternative to installed packs, references to Package Description Files on
 ## Optional timestamp file for last update
 Whenever the set of installed packs got changed or the local_repository.pidx file got edited, the empty file `pack.idx` is touched (the timestamp of the file gets updated). This file may be watched by tools to reread the installed packs, as pack versions may have been added or removed.
 
-## Optional Index of public packs
+## Optional Package Description cache for a public index
 ### Introduction:
-Publicly available packs are listed by package index files. One such maintained index file can be found on [https://www.keil.com/pack/index.pidx](https://www.keil.com/pack/index.pidx). The process for downloading a pack with the ID <vendor>.<name>.<version> the following steps need to be performed:
+Publicly available packs are listed by package index files. One such maintained index file is here [https://www.keil.com/pack/index.pidx](https://www.keil.com/pack/index.pidx). The process for installing a pack with the ID <vendor>.<name>.<version> requires the following steps need to be performed:
 1. download the index.pidx to be used
 2. search for a <pdsc> tag  with matching `vendor` and `name` attribute
 3. download the package description file constructing the url from the attributes 'url''vendor'.'name'.pdsc
