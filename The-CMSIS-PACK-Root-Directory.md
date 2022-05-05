@@ -21,7 +21,7 @@ All files and directories shall be 'read-only' in order to prevent users from ed
 As an alternative to installed packs, references to Package Description Files on the local filesystem can be added to the local repository index file stored in:
 - `$CMSIS_PACK_ROOT/.Local/local_repository.pidx`
 - This file needs to comply with the [PackIndex.xsd](https://github.com/Open-CMSIS-Pack/Open-CMSIS-Pack-Spec/blob/main/schema/PackIndex.xsd) schema file. The version attribute can be set to `0.0.0` as it cannot be relied on (see below).
-* Packs store outside of the `$CMSIS_PACK_ROOT` are expected to be `writable`. All tools must always explicitly read the version from the referenced `<vendor>.<name>.pdsc` as this might get edited at any time. Therefore the version attribute in the local_repository.pidx file is ignored.
+* Packs stored outside of the `$CMSIS_PACK_ROOT` are expected to be `writable`. All tools must always explicitly read the version from the referenced `<vendor>.<name>.pdsc` as this might get edited at any time. Therefore the version attribute in the local_repository.pidx file is ignored.
 
 ## Optional timestamp file for last update
 Whenever the set of installed packs got changed or the local_repository.pidx file got edited, the empty file `pack.idx` is touched (the timestamp of the file gets updated). This file may be watched by tools to reread the installed packs, as pack versions may have been added or removed.
