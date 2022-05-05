@@ -28,14 +28,14 @@ Whenever the set of installed packs got changed or the local_repository.pidx fil
 
 ## Optional Package Description cache for a public index
 ### Introduction:
-Publicly available packs are listed by package index files. One such maintained index file is here [https://www.keil.com/pack/index.pidx](https://www.keil.com/pack/index.pidx). The process for installing a pack with the ID <vendor>.<name>.<version> requires the following steps need to be performed:
+Publicly available packs are listed by package index files. One such maintained index file is here [https://www.keil.com/pack/index.pidx](https://www.keil.com/pack/index.pidx). The process for installing a pack with the ID `<vendor>.<name>.<version>` requires the following steps need to be performed:
 1. download the index.pidx to be used
-2. search for a <pdsc> tag  with matching `vendor` and `name` attribute
-3. download the package description file constructing the url from the attributes 'url''vendor'.'name'.pdsc
-4. read the <vendor>.<name>.pdsc file's `<releases>` section to find the `<release>` tag with a 'version' attribute matching the requested pack version.
-5. if the matching `<release>` tag contains an attribute 'url' download the request pack from the specified location and store that file as <vendor>.<name>.<version>.pack.
-Otherwise download the pack constructing the url from the `<url>` element followed by <vendor>.<name>.<version>.pack.
-6. extract the downloaded zip compliant archive to $CMSIS_PACK_ROOT/<vendor>/<name>/<version>
+2. search for a `<pdsc>` tag  with matching `vendor` and `name` attribute
+3. download the package description file constructing the url from the attributes 'url','vendor'.'name'.pdsc
+4. read the `<vendor>.<name>.pdsc` file's `<releases>` section to find the `<release>` tag with a 'version' attribute matching the requested pack version.
+5. if the matching `<release>` tag contains an attribute 'url' download the request pack from the specified location and store that file as `<vendor>.<name>.<version>.pack`.
+Otherwise download the pack constructing the url from the `<url>` element followed by `<vendor>.<name>.<version>.pack`.
+6. extract the downloaded zip compliant archive to `$CMSIS_PACK_ROOT/<vendor>/<name>/<version>`
 
 ### Caching public pack information:
 The following description covers the implementation of the cache as it is implemented by cpackget, MDK packinstaller and CMSIS Eclipse pack manage. In order for different tools to share the cache information in a common CMSIS_PACK_ROOT directory, files shall be located in the directory `$CMSIS_PACK_ROOT/.Web`
@@ -64,7 +64,7 @@ If the installation of a pack version is gated by a license (`<license>` tag in 
 ```
 $CMSIS_PACK_ROOT/.Download/<vendor>.<name>.<version>.lic.<ext>
 ```
-Where '<ext>' depends on the file extension specified in the `<license>` tag.
+Where `<ext>` depends on the file extension specified in the `<license>` tag.
 
-Pack installer shall provide commands for removing files from the .Download/ directory. Deleting files from this directory must not lead to any other operations failing.
+Pack installer shall provide commands for removing files from the `.Download/` directory. Deleting files from this directory or even having no `.Download/` directory must not lead to any operations failing.
  
