@@ -22,6 +22,11 @@ As an alternative to installed packs, references to Package Description Files on
 - `$CMSIS_PACK_ROOT/.Local/local_repository.pidx`
 - This file needs to comply with the [PackIndex.xsd](https://github.com/Open-CMSIS-Pack/Open-CMSIS-Pack-Spec/blob/main/schema/PackIndex.xsd) schema file. The version attribute can be set to `0.0.0` as it cannot be relied on (see below).
 * Packs stored outside of the `$CMSIS_PACK_ROOT` are expected to be `writable`. All tools must always explicitly read the version from the referenced `<vendor>.<name>.pdsc` as this might get edited at any time. Therefore the version attribute in the local_repository.pidx file is ignored.
+* If the same pack version is both installed as well as specified via the local_repository.pidx, the pack version from the local_repository takes precedence. The introduction of the local_repository.pidx does not change how by default the latest 'installed' pack version is used by the tools.
+In order for the tools to make use the pack version from the local_repository.pidx is to either
+a) ensure that the local_repository pack version has the highest version
+or
+b) specify the pack version referenced by the local_repository explicitly in the project description.
 
 ## Optional timestamp file for last update
 Whenever the set of installed packs got changed or the local_repository.pidx file got edited, the empty file `pack.idx` is touched (the timestamp of the file gets updated). This file may be watched by tools to reread the installed packs, as pack versions may have been added or removed.
