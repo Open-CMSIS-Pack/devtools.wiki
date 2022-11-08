@@ -19,8 +19,8 @@ All files and directories shall be 'read-only' in order to prevent users from ed
 
 ## Mandatory 'Local Repository Packs'
 As an alternative to installed packs, references to Package Description Files on the local filesystem can be added to the local repository index file stored in:
-- `$CMSIS_PACK_ROOT/.Local/local_repository.pidx`
-- This file needs to comply with the [PackIndex.xsd](https://github.com/Open-CMSIS-Pack/Open-CMSIS-Pack-Spec/blob/main/schema/PackIndex.xsd) schema file. The version attribute can be set to `0.0.0` as it cannot be relied on (see below).
+* `$CMSIS_PACK_ROOT/.Local/local_repository.pidx`
+* This file needs to comply with the [PackIndex.xsd](https://github.com/Open-CMSIS-Pack/Open-CMSIS-Pack-Spec/blob/main/schema/PackIndex.xsd) schema file. The version attribute can be set to `0.0.0` as it cannot be relied on (see below).
 * Packs stored outside of the `$CMSIS_PACK_ROOT` are expected to be `writable`. All tools must always explicitly read the version from the referenced `<vendor>.<name>.pdsc` as this might get edited at any time. Therefore the version attribute in the local_repository.pidx file is ignored.
 * If the same pack version is both installed as well as specified via the local_repository.pidx, the pack version from the local_repository takes precedence. The introduction of the local_repository.pidx does not change how by default the latest 'installed' pack version is used by the tools.
 In order for the tools to make use the pack version from the local_repository.pidx is to either
@@ -46,8 +46,9 @@ Otherwise download the pack constructing the url from the `<url>` element follow
 The following description covers the implementation of the cache as it is implemented by cpackget, MDK packinstaller and CMSIS Eclipse pack manage. In order for different tools to share the cache information in a common CMSIS_PACK_ROOT directory, files shall be located in the directory `$CMSIS_PACK_ROOT/.Web`
 
 This directory contains:
-- index.pidx
-- a copy of all package description files listed in the index.pidx file
+* index.pidx
+* a copy of all package description files (`<vendor>.<name>.pdsc`) listed in the index.pidx file
+
 Note: For the https://www.keil.com/pack/index.pidx a copy of all listed pdsc files can be downloaded replacing the attribute from the index.pidx with `url="https://www.keil.com/pack/"` for reliable and fast download.
 
 The update process is:
