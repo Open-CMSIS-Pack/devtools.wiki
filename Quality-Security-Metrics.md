@@ -1,4 +1,4 @@
-The Quality Metrics for devtools table provides a comprehensive overview of key performance indicators related to the quality and security of the cbuild project. This table is intended to facilitate ongoing monitoring and evaluation of the project’s health by tracking essential metrics on a monthly basis.
+The Quality Metrics for devtools table provides a comprehensive overview of key performance indicators related to the quality and security of the devtools project. This table is intended to facilitate ongoing monitoring and evaluation of the project’s health by tracking essential metrics on a monthly basis.
 
 **Last Reviewed On:** _Nov-2024_
 
