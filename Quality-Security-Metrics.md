@@ -1,6 +1,6 @@
 The Quality Metrics for devtools table provides a comprehensive overview of key performance indicators related to the quality and security of the devtools project. This table is intended to facilitate ongoing monitoring and evaluation of the project’s health by tracking essential metrics on a monthly basis.
 
-**Last Reviewed On:** _Nov-2024_
+**Last Updated On:** _Oct-2025_
 
 **Purpose of the Metrics:**
 * **Code Coverage (%):** Measures the percentage of code that is tested by automated tests. A higher coverage percentage indicates better test coverage and potentially fewer bugs.
@@ -20,16 +20,16 @@ The Quality Metrics for devtools table provides a comprehensive overview of key 
 
 | Metric                         | Month          | Value       | Notes/Comments                           |
 |--------------------------------|----------------|-------------|------------------------------------------|
-| **Code Coverage (%)**          | Nov-2024       | [64.92%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools) | Overall devtool code coverage level at this month. |
-| **buildmgr (%)**               | Nov-2024       | [73.94%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fbuildmgr) | buildmgr code coverage level at this month. |
-| **packchk (%)**                | Nov-2024       | [65.65%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fpackchk) | packchk code coverage level at this month. |
-| **packgen (%)**                | Nov-2024       | [77.88%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fpackgen) | packgen code coverage level at this month. |
-| **projmgr (%)**                | Nov-2024       | [81.73%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fprojmgr) | projmgr code coverage level at this month. |
-| **svdconv (%)**                | Nov-2024       | [40.25%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fsvdconv) | svdconv code coverage level at this month. |
-| **Blocker Issues Raised**      | Nov-2024       | 0           | Blockers reported this month.            |
-| **Blocker Issues Closed**      | Nov-2024       | 0           | Blockers resolved this month.            |
-| **Regression Issues Raised**   | Nov-2024       | 0           | New regressions reported this month.     |
-| **Regression Issues Closed**   | Nov-2024       | 0           | Regressions resolved this month.         |
-| **Security Score**             | Nov-2024       | [6.5/10](https://securityscorecards.dev/viewer/?uri=github.com/Open-CMSIS-Pack/devtools) | Security assessment rating. |
-| **Severe Open Vulnerabilities**| Nov-2024       | [0](https://github.com/Open-CMSIS-Pack/devtools/security/code-scanning) | Total critical vulnerabilities remaining.|
+| **Code Coverage (%)**          | Oct-2025       | [66.77%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools) | Overall devtool code coverage level at this month. |
+| **buildmgr (%)**               | Oct-2025       | [73.96%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fbuildmgr) | buildmgr code coverage level at this month. |
+| **packchk (%)**                | Oct-2025       | [70.18%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fpackchk) | packchk code coverage level at this month. |
+| **packgen (%)**                | Oct-2025       | [77.88%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fpackgen) | packgen code coverage level at this month. |
+| **projmgr (%)**                | Oct-2025       | [80.94%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fprojmgr) | projmgr code coverage level at this month. |
+| **svdconv (%)**                | Oct-2025       | [40.75%](https://app.codecov.io/gh/Open-CMSIS-Pack/devtools/tree/main/tools%2Fsvdconv) | svdconv code coverage level at this month. |
+| **Blocker Issues Raised**      | Oct-2025       | 0           | Blockers reported this month.            |
+| **Blocker Issues Closed**      | Oct-2025       | 0           | Blockers resolved this month.            |
+| **Regression Issues Raised**   | Oct-2025       | 0           | New regressions reported this month.     |
+| **Regression Issues Closed**   | Oct-2025       | 0           | Regressions resolved this month.         |
+| **Security Score**             | Oct-2025       | [6.5/10](https://securityscorecards.dev/viewer/?uri=github.com/Open-CMSIS-Pack/devtools) | Security assessment rating. |
+| **Severe Open Vulnerabilities**| Oct-2025       | [1](https://github.com/Open-CMSIS-Pack/devtools/security/code-scanning) | Total critical vulnerabilities remaining.|
 
